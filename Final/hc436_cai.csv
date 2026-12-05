@@ -1,0 +1,185 @@
+id,description,units,answer
+1a_iv_call_85,"Implied vol, Call K=85",decimal (0.25 = 25%),0.39987082346651664
+1a_iv_call_90,"Implied vol, Call K=90",decimal (0.25 = 25%),0.33964241932583167
+1a_iv_call_95,"Implied vol, Call K=95",decimal (0.25 = 25%),0.3007154078723629
+1a_iv_call_100,"Implied vol, Call K=100",decimal (0.25 = 25%),0.279997723964483
+1a_iv_call_105,"Implied vol, Call K=105",decimal (0.25 = 25%),0.2749460939580953
+1a_iv_call_110,"Implied vol, Call K=110",decimal (0.25 = 25%),0.2834266089595462
+1a_iv_call_115,"Implied vol, Call K=115",decimal (0.25 = 25%),0.303655875027978
+1a_iv_put_85,"Implied vol, Put K=85",decimal (0.25 = 25%),0.39987266284263767
+1a_iv_put_90,"Implied vol, Put K=90",decimal (0.25 = 25%),0.38015834797255127
+1a_iv_put_95,"Implied vol, Put K=95",decimal (0.25 = 25%),0.3007164760971267
+1a_iv_put_100,"Implied vol, Put K=100",decimal (0.25 = 25%),0.27999866808116036
+1a_iv_put_105,"Implied vol, Put K=105",decimal (0.25 = 25%),0.2749471682827446
+1a_iv_put_110,"Implied vol, Put K=110",decimal (0.25 = 25%),0.28342812689416946
+1a_iv_put_115,"Implied vol, Put K=115",decimal (0.25 = 25%),0.30365820177152986
+1b_parity_85,"Parity residual C-P-(S-K*exp(-rT)), K=85",dollars,-0.000010922826325199253
+1b_parity_90,"Parity residual C-P-(S-K*exp(-rT)), K=90",dollars,-0.35001156534551825
+1b_parity_95,"Parity residual C-P-(S-K*exp(-rT)), K=95",dollars,-0.000012207864710234162
+1b_parity_100,"Parity residual C-P-(S-K*exp(-rT)), K=100",dollars,-0.000012850383902307527
+1b_parity_105,"Parity residual C-P-(S-K*exp(-rT)), K=105",dollars,-0.000013492903109479926
+1b_parity_110,"Parity residual C-P-(S-K*exp(-rT)), K=110",dollars,-0.000014135422301109202
+1b_parity_115,"Parity residual C-P-(S-K*exp(-rT)), K=115",dollars,-0.000014777941494514835
+1c_am_call_nodiv,"American call K=100, no dividend, N=30",dollars,4.057858620986969
+1c_am_put_nodiv,"American put K=100, no dividend, N=30",dollars,3.577040319245255
+1c_am_call_div,"American call K=100, 1.50 dividend at step 15, N=30",dollars,3.528374207750439
+1c_am_put_div,"American put K=100, 1.50 dividend at step 15, N=30",dollars,4.403731721169785
+1d_delta,Book delta,shares of ABC,107.13234008666254
+1d_gamma,Book gamma,shares per dollar,0.8750301036558872
+1d_vega,Book vega (per 1.00 change in vol),dollars,423.1867508196058
+1d_theta,Book theta (per year),dollars per year,-252.03851335071386
+1d_hedge,"ABC shares to trade for delta neutral (negative = sell), nearest share",shares,-107
+2a_ABC_norm_mu,ABC normal mean,daily return,0.0007000000000000023
+2a_ABC_norm_sd,ABC normal sd,daily return,0.017994076934515008
+2a_ABC_t_mu,ABC t location,daily return,0.0002547527020021955
+2a_ABC_t_scale,ABC t scale,daily return,0.013531565435329365
+2a_ABC_t_nu,ABC t degrees of freedom,"",4.491420840709102
+2a_ABC_pick,ABC AICc choice (Normal or T),text,T
+2a_XYZ_norm_mu,XYZ normal mean,daily return,0.0005000000000000036
+2a_XYZ_norm_sd,XYZ normal sd,daily return,0.013628790626503354
+2a_XYZ_t_mu,XYZ t location,daily return,0.000500232853349706
+2a_XYZ_t_scale,XYZ t scale,daily return,0.013619759384113837
+2a_XYZ_t_nu,XYZ t degrees of freedom,"",1380453.1171422875
+2a_XYZ_pick,XYZ AICc choice (Normal or T),text,Normal
+2a_LMN_norm_mu,LMN normal mean,daily return,0.0008000000000000014
+2a_LMN_norm_sd,LMN normal sd,daily return,0.02205150732745115
+2a_LMN_t_mu,LMN t location,daily return,0.0003794211239888062
+2a_LMN_t_scale,LMN t scale,daily return,0.016751118056550787
+2a_LMN_t_nu,LMN t degrees of freedom,"",4.574819001569836
+2a_LMN_pick,LMN AICc choice (Normal or T),text,T
+2a_QRS_norm_mu,QRS normal mean,daily return,0.0004000000000000017
+2a_QRS_norm_sd,QRS normal sd,daily return,0.009954170182146782
+2a_QRS_t_mu,QRS t location,daily return,0.0003999927844252413
+2a_QRS_t_scale,QRS t scale,daily return,0.009947559760035831
+2a_QRS_t_nu,QRS t degrees of freedom,"",63086768.904785484
+2a_QRS_pick,QRS AICc choice (Normal or T),text,Normal
+2b_R_ABC_XYZ,Copula correlation ABC-XYZ,"",0.48636836449294646
+2b_R_ABC_LMN,Copula correlation ABC-LMN,"",0.3773048066831815
+2b_R_ABC_QRS,Copula correlation ABC-QRS,"",0.26054995343550935
+2b_R_XYZ_LMN,Copula correlation XYZ-LMN,"",0.45339493430396083
+2b_R_XYZ_QRS,Copula correlation XYZ-QRS,"",0.3478800401962931
+2b_R_LMN_QRS,Copula correlation LMN-QRS,"",0.4961980934643603
+2c_stocks_VaR95,"5-day VaR95, stocks only",dollars,3372.3028645679724
+2c_stocks_ES95,"5-day ES95, stocks only",dollars,4302.350007173294
+2c_options_VaR95,"5-day VaR95, options only",dollars,608.7278702157505
+2c_options_ES95,"5-day ES95, options only",dollars,866.2685438180442
+2c_total_VaR95,"5-day VaR95, total book",dollars,2938.7041510790837
+2c_total_ES95,"5-day ES95, total book",dollars,3725.6279352084844
+2d_dn_VaR95,"5-day delta normal VaR95, total book",dollars,3135.6990995842298
+2e_hedged_VaR95,"5-day VaR95, delta-hedged total book",dollars,2556.089051357729
+2e_hedged_ES95,"5-day ES95, delta-hedged total book",dollars,3247.5561206370166
+3a_S01_bMkt,S01 market beta,"",1.1303431579036525
+3a_S01_bSMB,S01 SMB beta,"",0.49565188540160077
+3a_S01_bHML,S01 HML beta,"",0.4474086601200433
+3a_S01_sys,"S01 systematic share of variance (B'FB / (B'FB + D)), sample F",fraction,0.594222937719346
+3a_S02_bMkt,S02 market beta,"",0.6498056464254914
+3a_S02_bSMB,S02 SMB beta,"",-0.2979626800046341
+3a_S02_bHML,S02 HML beta,"",0.6482681180951144
+3a_S02_sys,"S02 systematic share of variance (B'FB / (B'FB + D)), sample F",fraction,0.4837449896546392
+3a_S03_bMkt,S03 market beta,"",1.4767964156791114
+3a_S03_bSMB,S03 SMB beta,"",0.646597184667673
+3a_S03_bHML,S03 HML beta,"",-0.29433126685789524
+3a_S03_sys,"S03 systematic share of variance (B'FB / (B'FB + D)), sample F",fraction,0.4999494079690752
+3a_S04_bMkt,S04 market beta,"",0.8898602390915341
+3a_S04_bSMB,S04 SMB beta,"",0.001022016542368498
+3a_S04_bHML,S04 HML beta,"",0.14872341409713433
+3a_S04_sys,"S04 systematic share of variance (B'FB / (B'FB + D)), sample F",fraction,0.667059835037542
+3a_S05_bMkt,S05 market beta,"",1.1193348351756334
+3a_S05_bSMB,S05 SMB beta,"",0.47389795617319613
+3a_S05_bHML,S05 HML beta,"",0.7231472299062165
+3a_S05_sys,"S05 systematic share of variance (B'FB / (B'FB + D)), sample F",fraction,0.44087342896958137
+3a_S06_bMkt,S06 market beta,"",0.5877540303477696
+3a_S06_bSMB,S06 SMB beta,"",-0.4355069441260335
+3a_S06_bHML,S06 HML beta,"",0.17672790155791115
+3a_S06_sys,"S06 systematic share of variance (B'FB / (B'FB + D)), sample F",fraction,0.5795146420898842
+3a_S07_bMkt,S07 market beta,"",0.9605977882200281
+3a_S07_bSMB,S07 SMB beta,"",0.8941127867054628
+3a_S07_bHML,S07 HML beta,"",-0.3095534921907681
+3a_S07_sys,"S07 systematic share of variance (B'FB / (B'FB + D)), sample F",fraction,0.4479534717572563
+3a_S08_bMkt,S08 market beta,"",1.3976770077167164
+3a_S08_bSMB,S08 SMB beta,"",-0.1884701512430309
+3a_S08_bHML,S08 HML beta,"",-0.6969042923007358
+3a_S08_sys,"S08 systematic share of variance (B'FB / (B'FB + D)), sample F",fraction,0.5512524116425729
+3a_S09_bMkt,S09 market beta,"",0.7629153645031701
+3a_S09_bSMB,S09 SMB beta,"",0.487249554537461
+3a_S09_bHML,S09 HML beta,"",0.3720837324826884
+3a_S09_sys,"S09 systematic share of variance (B'FB / (B'FB + D)), sample F",fraction,0.4944884100365035
+3a_S10_bMkt,S10 market beta,"",1.0434176575552705
+3a_S10_bSMB,S10 SMB beta,"",0.24703041556352123
+3a_S10_bHML,S10 HML beta,"",-0.024117002095633944
+3a_S10_sys,"S10 systematic share of variance (B'FB / (B'FB + D)), sample F",fraction,0.6795666677212079
+3b_S01_vol,"S01 annualized vol under Sigma = 255(BFB'+D), EW F",decimal,0.3184061170177928
+3b_S02_vol,"S02 annualized vol under Sigma = 255(BFB'+D), EW F",decimal,0.21381407679554643
+3b_S03_vol,"S03 annualized vol under Sigma = 255(BFB'+D), EW F",decimal,0.44203611541361426
+3b_S04_vol,"S04 annualized vol under Sigma = 255(BFB'+D), EW F",decimal,0.22557246734937564
+3b_S05_vol,"S05 annualized vol under Sigma = 255(BFB'+D), EW F",decimal,0.36750329377043367
+3b_S06_vol,"S06 annualized vol under Sigma = 255(BFB'+D), EW F",decimal,0.16319200039119033
+3b_S07_vol,"S07 annualized vol under Sigma = 255(BFB'+D), EW F",decimal,0.33153426080314896
+3b_S08_vol,"S08 annualized vol under Sigma = 255(BFB'+D), EW F",decimal,0.3955740930444841
+3b_S09_vol,"S09 annualized vol under Sigma = 255(BFB'+D), EW F",decimal,0.24079819560439106
+3b_S10_vol,"S10 annualized vol under Sigma = 255(BFB'+D), EW F",decimal,0.2651870707290199
+3c_S01_wSR,"S01 weight, max Sharpe",fraction,0.17126136352667828
+3c_S01_wRP,"S01 weight, risk parity",fraction,0.07999180328439989
+3c_S02_wSR,"S02 weight, max Sharpe",fraction,0.21714514853047068
+3c_S02_wRP,"S02 weight, risk parity",fraction,0.1355451511418988
+3c_S03_wSR,"S03 weight, max Sharpe",fraction,0.01771245993887963
+3c_S03_wRP,"S03 weight, risk parity",fraction,0.06287739042909139
+3c_S04_wSR,"S04 weight, max Sharpe",fraction,0.13144949743552248
+3c_S04_wRP,"S04 weight, risk parity",fraction,0.10852714732328138
+3c_S05_wSR,"S05 weight, max Sharpe",fraction,0.11977351227309954
+3c_S05_wRP,"S05 weight, risk parity",fraction,0.07613094920721128
+3c_S06_wSR,"S06 weight, max Sharpe",fraction,0.026496828625911264
+3c_S06_wRP,"S06 weight, risk parity",fraction,0.16750048485562674
+3c_S07_wSR,"S07 weight, max Sharpe",fraction,0.03253954531369394
+3c_S07_wRP,"S07 weight, risk parity",fraction,0.09159590098254758
+3c_S08_wSR,"S08 weight, max Sharpe",fraction,0
+3c_S08_wRP,"S08 weight, risk parity",fraction,0.07193627328276227
+3c_S09_wSR,"S09 weight, max Sharpe",fraction,0.19832525373800833
+3c_S09_wRP,"S09 weight, risk parity",fraction,0.11314030741204487
+3c_S10_wSR,"S10 weight, max Sharpe",fraction,0.08529639061773586
+3c_S10_wRP,"S10 weight, risk parity",fraction,0.09275459208113587
+3c_SR_vol,Max Sharpe portfolio annual vol,decimal,0.21472762284707203
+3c_SR_sharpe,Max Sharpe portfolio Sharpe ratio,"",0.29745963399525893
+3c_RP_vol,Risk parity portfolio annual vol,decimal,0.2092664166822939
+3c_RP_sharpe,Risk parity portfolio Sharpe ratio,"",0.2878393253735584
+3d_SR_Mkt,max SR: share of ex-ante variance from Mkt,fraction,0.826833171191894
+3d_SR_SMB,max SR: share of ex-ante variance from SMB,fraction,0.018602481570577534
+3d_SR_HML,max SR: share of ex-ante variance from HML,fraction,0.06482411306636486
+3d_SR_Idio,max SR: share of ex-ante variance from Idio,fraction,0.08974023417116342
+3d_RP_Mkt,risk parity: share of ex-ante variance from Mkt,fraction,0.9047650037549586
+3d_RP_SMB,risk parity: share of ex-ante variance from SMB,fraction,0.01075931429636649
+3d_RP_HML,risk parity: share of ex-ante variance from HML,fraction,0.017230385326064204
+3d_RP_Idio,risk parity: share of ex-ante variance from Idio,fraction,0.06724529662261082
+3e_SR_ret_Mkt,"max SR: ex-post return attribution, Mkt (Carino linked)",decimal,0.06210090481957371
+3e_SR_ret_SMB,"max SR: ex-post return attribution, SMB (Carino linked)",decimal,0.007977169899939551
+3e_SR_ret_HML,"max SR: ex-post return attribution, HML (Carino linked)",decimal,0.06641250574780747
+3e_SR_ret_Alpha,"max SR: ex-post return attribution, Alpha (Carino linked)",decimal,0.003461205258749562
+3e_SR_ret_Total,"max SR: ex-post return attribution, Total (Carino linked)",decimal,0.13995178572607037
+3e_SR_vol_Mkt,"max SR: ex-post vol attribution, Mkt (daily sd)",decimal,0.012942278396627302
+3e_SR_vol_SMB,"max SR: ex-post vol attribution, SMB (daily sd)",decimal,0.0004386445811692072
+3e_SR_vol_HML,"max SR: ex-post vol attribution, HML (daily sd)",decimal,-0.00013630782757691632
+3e_SR_vol_Alpha,"max SR: ex-post vol attribution, Alpha (daily sd)",decimal,0.0010074698533262664
+3e_SR_vol_Total,"max SR: ex-post vol attribution, Total (daily sd)",decimal,0.014252085003545856
+3e_RP_ret_Mkt,"risk parity: ex-post return attribution, Mkt (Carino linked)",decimal,0.06174312981637793
+3e_RP_ret_SMB,"risk parity: ex-post return attribution, SMB (Carino linked)",decimal,0.0047155241456385555
+3e_RP_ret_HML,"risk parity: ex-post return attribution, HML (Carino linked)",decimal,0.03148502584044487
+3e_RP_ret_Alpha,"risk parity: ex-post return attribution, Alpha (Carino linked)",decimal,-0.00003187651178379929
+3e_RP_ret_Total,"risk parity: ex-post return attribution, Total (Carino linked)",decimal,0.09791180329067717
+3e_RP_vol_Mkt,"risk parity: ex-post vol attribution, Mkt (daily sd)",decimal,0.013406690974589455
+3e_RP_vol_SMB,"risk parity: ex-post vol attribution, SMB (daily sd)",decimal,0.00027915443156369216
+3e_RP_vol_HML,"risk parity: ex-post vol attribution, HML (daily sd)",decimal,-0.00017881290331621716
+3e_RP_vol_Alpha,"risk parity: ex-post vol attribution, Alpha (daily sd)",decimal,0.0006670444903873063
+3e_RP_vol_Total,"risk parity: ex-post vol attribution, Total (daily sd)",decimal,0.014174076993224236
+4a_wESRP_ABC,"ABC weight, ES risk parity",fraction,0.19778269417584227
+4a_wESRP_XYZ,"XYZ weight, ES risk parity",fraction,0.26330558017917555
+4a_wESRP_LMN,"LMN weight, ES risk parity",fraction,0.15142893000961155
+4a_wESRP_QRS,"QRS weight, ES risk parity",fraction,0.3874827956353706
+4a_ES,"5-day ES95 of the ES risk parity portfolio, as a return",decimal,0.04677962936984045
+4b_wVolRP_ABC,"ABC weight, volatility risk parity on the simulated covariance",fraction,0.20617609294351066
+4b_wVolRP_XYZ,"XYZ weight, volatility risk parity on the simulated covariance",fraction,0.2591693600871789
+4b_wVolRP_LMN,"LMN weight, volatility risk parity on the simulated covariance",fraction,0.15660662703468517
+4b_wVolRP_QRS,"QRS weight, volatility risk parity on the simulated covariance",fraction,0.3780479199346253
+4b_ESshare_ABC,ABC share of portfolio ES under volatility risk parity (CES/ES),fraction,0.2610500195839599
+4b_ESshare_XYZ,XYZ share of portfolio ES under volatility risk parity (CES/ES),fraction,0.242519376724292
+4b_ESshare_LMN,LMN share of portfolio ES under volatility risk parity (CES/ES),fraction,0.25786586760699565
+4b_ESshare_QRS,QRS share of portfolio ES under volatility risk parity (CES/ES),fraction,0.2385647361029989
